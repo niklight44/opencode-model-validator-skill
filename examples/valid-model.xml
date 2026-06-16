@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Model>
+  <Entities>
+    <Entity name="Access">
+      <Properties>
+        <Property name="id" type="uuid" />
+        <Relation name="category" targetEntity="Category" />
+      </Properties>
+    </Entity>
+
+    <Entity name="Category">
+      <Relations>
+        <Relation name="accesses" targetEntity="Access" mappedBy="Access.category" />
+      </Relations>
+    </Entity>
+  </Entities>
+</Model>

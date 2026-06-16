@@ -1,0 +1,18 @@
+{
+  "name": "opencode-skill-model-validator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenCode skill helper for semantic validation of DDD Model XML files",
+  "scripts": {
+    "validate": "node bin/model-validator.mjs",
+    "test:invalid": "node bin/model-validator.mjs examples/invalid-model.xml --json",
+    "test:valid": "node bin/model-validator.mjs examples/valid-model.xml --json"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
